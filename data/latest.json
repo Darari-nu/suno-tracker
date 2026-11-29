@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:58:29.211Z",
+ "generatedAt": "2026-11-29T02:51:10.950Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1283,
+     "plays": 1285,
      "likes": 115,
      "comments": 11,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 678,
+     "views": 680,
      "likes": 6,
      "comments": 11,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -307,7 +307,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 546,
+     "plays": 554,
      "likes": 89,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
@@ -335,7 +335,7 @@
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
      "plays": 1273,
-     "likes": 142,
+     "likes": 143,
      "comments": 11,
      "createdAt": "2026-10-17T07:45:58.345Z"
     },
@@ -343,7 +343,7 @@
      "songId": "a17fcf24-d059-4568-bb02-207e889d1792",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
-     "plays": 108,
+     "plays": 117,
      "likes": 42,
      "comments": 4,
      "createdAt": "2026-11-26T09:46:29.265Z"
@@ -416,7 +416,7 @@
      "title": "Blue hour",
      "url": "https://suno.com/song/df2c59e1-8c9d-428c-9993-ac38b18c86b2",
      "plays": 954,
-     "likes": 285,
+     "likes": 284,
      "comments": 21,
      "createdAt": "2026-06-01T12:49:36.652Z"
     },
