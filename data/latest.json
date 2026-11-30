@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T10:51:23.252Z",
+ "generatedAt": "2026-11-30T23:51:08.445Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1294,
+     "plays": 1298,
      "likes": 116,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 689,
+     "views": 693,
      "likes": 6,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -300,7 +300,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1652,
+   "followers": 1650,
    "following": 859,
    "songs": [
     {
@@ -326,7 +326,7 @@
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
      "plays": 498,
-     "likes": 123,
+     "likes": 124,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
     },
@@ -334,7 +334,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1275,
+     "plays": 1276,
      "likes": 143,
      "comments": 11,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -344,8 +344,8 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 117,
-     "likes": 50,
-     "comments": 5,
+     "likes": 51,
+     "comments": 6,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
     {
@@ -424,7 +424,7 @@
      "songId": "9d1157bf-f4e0-44f4-b01a-e8ae2d5ccca1",
      "title": "side:B",
      "url": "https://suno.com/song/9d1157bf-f4e0-44f4-b01a-e8ae2d5ccca1",
-     "plays": 856,
+     "plays": 865,
      "likes": 287,
      "comments": 18,
      "createdAt": "2026-05-05T12:50:15.350Z"
@@ -514,7 +514,7 @@
      "songId": "4a93e8db-95d0-4c83-aeae-e4f720ba7b39",
      "title": "PLAYER (Cover)",
      "url": "https://suno.com/song/4a93e8db-95d0-4c83-aeae-e4f720ba7b39",
-     "plays": 2614,
+     "plays": 2641,
      "likes": 423,
      "comments": 23,
      "createdAt": "2025-12-31T17:54:19.184Z"
@@ -622,7 +622,7 @@
      "songId": "5b91255d-e68a-44cd-932f-b7cd1738ddca",
      "title": "A Traveler's Sonnet (Instrumental)",
      "url": "https://suno.com/song/5b91255d-e68a-44cd-932f-b7cd1738ddca",
-     "plays": 1756,
+     "plays": 1763,
      "likes": 228,
      "comments": 7,
      "createdAt": "2025-10-05T05:53:12.768Z"
@@ -777,8 +777,8 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 677,
-     "likes": 15,
+     "views": 678,
+     "likes": 16,
      "comments": 12,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
     },
