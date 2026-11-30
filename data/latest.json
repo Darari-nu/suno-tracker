@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:44:07.632Z",
+ "generatedAt": "2026-11-30T10:51:23.252Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1290,
+     "plays": 1294,
      "likes": 116,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -19,7 +19,7 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1156,
+     "plays": 1164,
      "likes": 43,
      "comments": 2,
      "createdAt": "2026-11-08T03:57:44.582Z"
@@ -37,7 +37,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1356,
+     "plays": 1364,
      "likes": 120,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -82,7 +82,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2227,
+     "plays": 2228,
      "likes": 298,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 685,
+     "views": 689,
      "likes": 6,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -273,7 +273,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 964,
+     "views": 965,
      "likes": 24,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -307,8 +307,8 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 561,
-     "likes": 90,
+     "plays": 570,
+     "likes": 93,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -334,7 +334,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1274,
+     "plays": 1275,
      "likes": 143,
      "comments": 11,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -344,7 +344,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 117,
-     "likes": 49,
+     "likes": 50,
      "comments": 5,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -533,7 +533,7 @@
      "title": "九十九神ジャンク",
      "url": "https://suno.com/song/9cc935d4-e782-4ebd-abc5-344fe5be484d",
      "plays": 626,
-     "likes": 254,
+     "likes": 255,
      "comments": 9,
      "createdAt": "2025-12-20T16:26:55.239Z"
     },
@@ -649,7 +649,7 @@
      "songId": "ecc0227e-1e99-4c3b-84b9-d25b427f0242",
      "title": "Onslaught（Instrumental）",
      "url": "https://suno.com/song/ecc0227e-1e99-4c3b-84b9-d25b427f0242",
-     "plays": 283,
+     "plays": 292,
      "likes": 112,
      "comments": 3,
      "createdAt": "2025-09-15T16:08:50.503Z"
@@ -777,7 +777,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 676,
+     "views": 677,
      "likes": 15,
      "comments": 12,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
