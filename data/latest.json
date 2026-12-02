@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:19:51.673Z",
+ "generatedAt": "2026-12-02T12:06:14.656Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1304,
+     "plays": 1311,
      "likes": 117,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -37,7 +37,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1364,
+     "plays": 1374,
      "likes": 120,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -64,7 +64,7 @@
      "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
      "title": "Cinderella",
      "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1042,
+     "plays": 1053,
      "likes": 262,
      "comments": 20,
      "createdAt": "2026-06-21T15:36:59.731Z"
@@ -82,7 +82,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2229,
+     "plays": 2253,
      "likes": 298,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -128,7 +128,7 @@
      "title": "ブリキ男",
      "url": "https://suno.com/song/e389d0aa-1acf-48d3-930c-2bca08b4613c",
      "plays": 1573,
-     "likes": 430,
+     "likes": 431,
      "comments": 31,
      "createdAt": "2026-02-28T15:12:19.645Z"
     },
@@ -255,8 +255,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 699,
-     "likes": 6,
+     "views": 706,
+     "likes": 7,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -273,7 +273,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 966,
+     "views": 967,
      "likes": 24,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -282,7 +282,7 @@
      "hookId": "c54f333f-5da6-4ec8-8b88-d6b10c476516",
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "songTitle": "満月と亀",
-     "views": 784,
+     "views": 785,
      "likes": 22,
      "comments": 17,
      "createdAt": "2026-10-11T02:37:31.260075+00:00"
@@ -300,15 +300,15 @@
   },
   {
    "name": "coban3137",
-   "followers": 1651,
+   "followers": 1653,
    "following": 860,
    "songs": [
     {
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 570,
-     "likes": 94,
+     "plays": 577,
+     "likes": 95,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -316,7 +316,7 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3857,
+     "plays": 3865,
      "likes": 627,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
@@ -343,8 +343,8 @@
      "songId": "a17fcf24-d059-4568-bb02-207e889d1792",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
-     "plays": 117,
-     "likes": 53,
+     "plays": 143,
+     "likes": 55,
      "comments": 6,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -370,8 +370,8 @@
      "songId": "6cdb38e4-7669-470a-8b8e-bffe9dfbe1b8",
      "title": "Clock Drift",
      "url": "https://suno.com/song/6cdb38e4-7669-470a-8b8e-bffe9dfbe1b8",
-     "plays": 310,
-     "likes": 162,
+     "plays": 318,
+     "likes": 163,
      "comments": 6,
      "createdAt": "2026-08-30T12:41:24.408Z"
     },
@@ -533,7 +533,7 @@
      "title": "九十九神ジャンク",
      "url": "https://suno.com/song/9cc935d4-e782-4ebd-abc5-344fe5be484d",
      "plays": 626,
-     "likes": 255,
+     "likes": 256,
      "comments": 9,
      "createdAt": "2025-12-20T16:26:55.239Z"
     },
@@ -568,8 +568,8 @@
      "songId": "53183945-29e6-4a24-b365-af5642354351",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/53183945-29e6-4a24-b365-af5642354351",
-     "plays": 1190,
-     "likes": 400,
+     "plays": 1198,
+     "likes": 401,
      "comments": 16,
      "createdAt": "2025-11-26T14:42:31.764Z"
     },
@@ -577,7 +577,7 @@
      "songId": "6b56cd00-b761-46c1-babb-d965340c3ba0",
      "title": "Happy Merry Christmas",
      "url": "https://suno.com/song/6b56cd00-b761-46c1-babb-d965340c3ba0",
-     "plays": 1660,
+     "plays": 1667,
      "likes": 367,
      "comments": 3,
      "createdAt": "2025-11-20T13:47:25.212Z"
