@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-04T08:48:52.403Z",
+ "generatedAt": "2026-12-04T17:35:55.782Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 989,
+   "followers": 990,
    "following": 386,
    "songs": [
     {
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1323,
+     "plays": 1325,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -20,7 +20,7 @@
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
      "plays": 1172,
-     "likes": 43,
+     "likes": 44,
      "comments": 2,
      "createdAt": "2026-11-08T03:57:44.582Z"
     },
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 710,
+     "views": 712,
      "likes": 8,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -300,15 +300,24 @@
   },
   {
    "name": "coban3137",
-   "followers": 1655,
-   "following": 864,
+   "followers": 1656,
+   "following": 863,
    "songs": [
+    {
+     "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
+     "title": "Orbital  Noise",
+     "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
+     "plays": 1982,
+     "likes": 431,
+     "comments": 19,
+     "createdAt": "2026-01-05T04:20:14.764Z"
+    },
     {
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "plays": 585,
-     "likes": 98,
+     "likes": 100,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -325,7 +334,7 @@
      "songId": "3667b43f-501c-4443-bba2-c72785145ec6",
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
-     "plays": 498,
+     "plays": 506,
      "likes": 125,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
@@ -335,7 +344,7 @@
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
      "plays": 1277,
-     "likes": 144,
+     "likes": 145,
      "comments": 11,
      "createdAt": "2026-10-17T07:45:58.345Z"
     },
@@ -343,7 +352,7 @@
      "songId": "a17fcf24-d059-4568-bb02-207e889d1792",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
-     "plays": 143,
+     "plays": 152,
      "likes": 59,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
@@ -352,7 +361,7 @@
      "songId": "f654ba7a-ddde-4adb-b6aa-b28491ee8095",
      "title": "とかげ",
      "url": "https://suno.com/song/f654ba7a-ddde-4adb-b6aa-b28491ee8095",
-     "plays": 592,
+     "plays": 599,
      "likes": 128,
      "comments": 12,
      "createdAt": "2026-09-18T13:19:00.812Z"
@@ -500,15 +509,6 @@
      "likes": 569,
      "comments": 23,
      "createdAt": "2026-01-11T08:46:57.644Z"
-    },
-    {
-     "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
-     "title": "Orbital  Noise",
-     "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
-     "plays": 1978,
-     "likes": 431,
-     "comments": 19,
-     "createdAt": "2026-01-05T04:20:14.764Z"
     },
     {
      "songId": "4a93e8db-95d0-4c83-aeae-e4f720ba7b39",
@@ -746,6 +746,15 @@
     }
    ],
    "hooks": [
+    {
+     "hookId": "9b2708ff-28aa-41c2-b6a5-9cccbb5b8878",
+     "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
+     "songTitle": "Orbital  Noise",
+     "views": 1,
+     "likes": 0,
+     "comments": 19,
+     "createdAt": "2026-12-04T13:19:02.017387+00:00"
+    },
     {
      "hookId": "a5ba94e1-9242-4a4f-b9f3-4ff7dc62d853",
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
