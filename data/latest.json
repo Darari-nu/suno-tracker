@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:38:24.370Z",
+ "generatedAt": "2026-12-05T23:39:56.983Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1329,
+     "plays": 1330,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 716,
+     "views": 717,
      "likes": 9,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -316,7 +316,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 585,
+     "plays": 592,
      "likes": 100,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
@@ -353,7 +353,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 152,
-     "likes": 59,
+     "likes": 60,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -361,7 +361,7 @@
      "songId": "f654ba7a-ddde-4adb-b6aa-b28491ee8095",
      "title": "とかげ",
      "url": "https://suno.com/song/f654ba7a-ddde-4adb-b6aa-b28491ee8095",
-     "plays": 599,
+     "plays": 608,
      "likes": 129,
      "comments": 12,
      "createdAt": "2026-09-18T13:19:00.812Z"
