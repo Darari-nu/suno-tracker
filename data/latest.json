@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:39:43.123Z",
+ "generatedAt": "2026-12-05T17:38:24.370Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1328,
+     "plays": 1329,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 715,
+     "views": 716,
      "likes": 9,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -308,7 +308,7 @@
      "title": "Orbital  Noise",
      "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "plays": 1982,
-     "likes": 432,
+     "likes": 434,
      "comments": 19,
      "createdAt": "2026-01-05T04:20:14.764Z"
     },
@@ -362,7 +362,7 @@
      "title": "とかげ",
      "url": "https://suno.com/song/f654ba7a-ddde-4adb-b6aa-b28491ee8095",
      "plays": 599,
-     "likes": 128,
+     "likes": 129,
      "comments": 12,
      "createdAt": "2026-09-18T13:19:00.812Z"
     },
