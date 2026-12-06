@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T14:56:52.875Z",
+ "generatedAt": "2026-12-06T22:13:25.091Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,7 +10,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3058,
+     "plays": 3065,
      "likes": 534,
      "comments": 40,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -19,7 +19,7 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1172,
+     "plays": 1173,
      "likes": 44,
      "comments": 2,
      "createdAt": "2026-11-08T03:57:44.582Z"
@@ -37,7 +37,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1375,
+     "plays": 1377,
      "likes": 120,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -46,7 +46,7 @@
      "songId": "e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
      "title": "鼓動  (Lyrics: coban)",
      "url": "https://suno.com/song/e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
-     "plays": 835,
+     "plays": 836,
      "likes": 96,
      "comments": 9,
      "createdAt": "2026-09-03T00:41:15.874Z"
@@ -55,7 +55,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1333,
+     "plays": 1336,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -73,7 +73,7 @@
      "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
      "title": "Cinderella",
      "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1062,
+     "plays": 1069,
      "likes": 262,
      "comments": 20,
      "createdAt": "2026-06-21T15:36:59.731Z"
@@ -91,7 +91,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2255,
+     "plays": 2256,
      "likes": 298,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -127,7 +127,7 @@
      "songId": "e389d0aa-1acf-48d3-930c-2bca08b4613c",
      "title": "ブリキ男",
      "url": "https://suno.com/song/e389d0aa-1acf-48d3-930c-2bca08b4613c",
-     "plays": 1573,
+     "plays": 1589,
      "likes": 431,
      "comments": 31,
      "createdAt": "2026-02-28T15:12:19.645Z"
@@ -155,7 +155,7 @@
      "title": "蹄",
      "url": "https://suno.com/song/b611d79e-6a38-4c7b-9999-036078b08ed7",
      "plays": 1603,
-     "likes": 383,
+     "likes": 384,
      "comments": 22,
      "createdAt": "2026-01-28T14:38:25.243Z"
     },
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 720,
+     "views": 723,
      "likes": 9,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -264,7 +264,7 @@
      "hookId": "3a1587a3-49a4-4b02-bb71-83e90523bec4",
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "songTitle": "Do!Pa! （instrumental）",
-     "views": 807,
+     "views": 808,
      "likes": 10,
      "comments": 3,
      "createdAt": "2026-11-08T14:50:18.071695+00:00"
@@ -273,7 +273,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 969,
+     "views": 970,
      "likes": 24,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -282,7 +282,7 @@
      "hookId": "c54f333f-5da6-4ec8-8b88-d6b10c476516",
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "songTitle": "満月と亀",
-     "views": 786,
+     "views": 788,
      "likes": 22,
      "comments": 17,
      "createdAt": "2026-10-11T02:37:31.260075+00:00"
@@ -291,7 +291,7 @@
      "hookId": "2be5ea5a-3c36-43b6-8bac-a278f9fbdada",
      "songId": "e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
      "songTitle": "鼓動  (Lyrics: coban)",
-     "views": 54,
+     "views": 55,
      "likes": 3,
      "comments": 9,
      "createdAt": "2026-09-03T07:15:37.396143+00:00"
@@ -307,7 +307,7 @@
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "title": "Orbital  Noise",
      "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
-     "plays": 1982,
+     "plays": 1992,
      "likes": 434,
      "comments": 20,
      "createdAt": "2026-01-05T04:20:14.764Z"
@@ -316,7 +316,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 592,
+     "plays": 601,
      "likes": 100,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
@@ -352,7 +352,7 @@
      "songId": "a17fcf24-d059-4568-bb02-207e889d1792",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
-     "plays": 152,
+     "plays": 159,
      "likes": 60,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
@@ -478,7 +478,7 @@
      "songId": "9afbbb8b-684a-4295-b15c-14248d25dfac",
      "title": "渦中",
      "url": "https://suno.com/song/9afbbb8b-684a-4295-b15c-14248d25dfac",
-     "plays": 2178,
+     "plays": 2200,
      "likes": 492,
      "comments": 31,
      "createdAt": "2026-02-17T14:41:34.050Z"
@@ -750,7 +750,7 @@
      "hookId": "9b2708ff-28aa-41c2-b6a5-9cccbb5b8878",
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "songTitle": "Orbital  Noise",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 20,
      "createdAt": "2026-12-04T13:19:02.017387+00:00"
