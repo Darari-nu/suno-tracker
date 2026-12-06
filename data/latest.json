@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-06T05:02:02.490Z",
+ "generatedAt": "2026-12-06T14:56:52.875Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 992,
+   "followers": 991,
    "following": 386,
    "songs": [
     {
-     "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "title": "狩蜂",
-     "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1332,
-     "likes": 118,
-     "comments": 12,
-     "createdAt": "2026-08-21T11:50:30.545Z"
+     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "title": "テンセグリティ",
+     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "plays": 3058,
+     "likes": 534,
+     "comments": 40,
+     "createdAt": "2026-03-12T03:13:40.426Z"
     },
     {
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
@@ -37,7 +37,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1374,
+     "plays": 1375,
      "likes": 120,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -50,6 +50,15 @@
      "likes": 96,
      "comments": 9,
      "createdAt": "2026-09-03T00:41:15.874Z"
+    },
+    {
+     "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
+     "title": "狩蜂",
+     "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
+     "plays": 1333,
+     "likes": 118,
+     "comments": 12,
+     "createdAt": "2026-08-21T11:50:30.545Z"
     },
     {
      "songId": "eb6c1961-54ab-402e-8264-40773a4dc570",
@@ -113,15 +122,6 @@
      "likes": 382,
      "comments": 25,
      "createdAt": "2026-04-01T14:03:51.967Z"
-    },
-    {
-     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "title": "テンセグリティ",
-     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3050,
-     "likes": 534,
-     "comments": 40,
-     "createdAt": "2026-03-12T03:13:40.426Z"
     },
     {
      "songId": "e389d0aa-1acf-48d3-930c-2bca08b4613c",
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 719,
+     "views": 720,
      "likes": 9,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -282,7 +282,7 @@
      "hookId": "c54f333f-5da6-4ec8-8b88-d6b10c476516",
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "songTitle": "満月と亀",
-     "views": 785,
+     "views": 786,
      "likes": 22,
      "comments": 17,
      "createdAt": "2026-10-11T02:37:31.260075+00:00"
@@ -300,8 +300,8 @@
   },
   {
    "name": "coban3137",
-   "followers": 1655,
-   "following": 863,
+   "followers": 1656,
+   "following": 864,
    "songs": [
     {
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
