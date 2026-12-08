@@ -1,4 +1,3 @@
-{"ts":"2026-11-08T10:56:37.537Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":26},"coban3137":{"success":true,"method":"api","songCount":48}},"anomalies":[]}
 {"ts":"2026-11-08T16:54:55.733Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":48}},"anomalies":[{"type":"NEW_SONG","severity":"info","artist":"darari_nu","message":"🆕 **新曲検知** (darari_nu): \"Do!Pa! （instrumental）\" が新しくリリースされました！"}]}
 {"ts":"2026-11-08T20:55:38.042Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":48}},"anomalies":[]}
 {"ts":"2026-11-09T00:23:36.669Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":48}},"anomalies":[]}
@@ -82,3 +81,4 @@
 {"ts":"2026-12-07T03:54:57.333Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":49}},"anomalies":[{"type":"STALE_DATA","severity":"info","artist":"darari_nu","message":"darari_nu の全データが前回と同一。取得がスタックしている可能性あり"},{"type":"STALE_DATA","severity":"info","artist":"coban3137","message":"coban3137 の全データが前回と同一。取得がスタックしている可能性あり"}]}
 {"ts":"2026-12-07T14:30:12.872Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[{"type":"NEW_SONG","severity":"info","artist":"coban3137","message":"🆕 **新曲検知** (coban3137): \"路地裏サーカス\" が新しくリリースされました！"}]}
 {"ts":"2026-12-08T03:55:00.791Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
+{"ts":"2026-12-08T15:03:36.838Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
