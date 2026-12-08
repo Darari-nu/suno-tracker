@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-07T14:30:09.791Z",
+ "generatedAt": "2026-12-08T03:55:00.789Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 989,
+   "followers": 988,
    "following": 386,
    "songs": [
     {
@@ -55,7 +55,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1337,
+     "plays": 1338,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 724,
+     "views": 725,
      "likes": 9,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -300,16 +300,16 @@
   },
   {
    "name": "coban3137",
-   "followers": 1656,
-   "following": 865,
+   "followers": 1658,
+   "following": 866,
    "songs": [
     {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 50,
-     "likes": 14,
-     "comments": 4,
+     "plays": 335,
+     "likes": 34,
+     "comments": 6,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
     {
@@ -325,8 +325,8 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 601,
-     "likes": 100,
+     "plays": 610,
+     "likes": 101,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -344,7 +344,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 167,
-     "likes": 62,
+     "likes": 66,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -353,8 +353,8 @@
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
      "plays": 1277,
-     "likes": 145,
-     "comments": 11,
+     "likes": 147,
+     "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
     },
     {
@@ -380,7 +380,7 @@
      "title": "Clock Drift",
      "url": "https://suno.com/song/6cdb38e4-7669-470a-8b8e-bffe9dfbe1b8",
      "plays": 318,
-     "likes": 164,
+     "likes": 165,
      "comments": 6,
      "createdAt": "2026-08-30T12:41:24.408Z"
     },
@@ -759,9 +759,9 @@
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 10,
-     "likes": 1,
-     "comments": 4,
+     "views": 72,
+     "likes": 2,
+     "comments": 6,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
     },
     {
@@ -806,7 +806,7 @@
      "songTitle": "Gestalt",
      "views": 679,
      "likes": 16,
-     "comments": 12,
+     "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
     },
     {
