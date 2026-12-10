@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T13:59:17.654Z",
+ "generatedAt": "2026-12-10T04:56:37.026Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 987,
+   "followers": 988,
    "following": 386,
    "songs": [
     {
@@ -19,7 +19,7 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1173,
+     "plays": 1175,
      "likes": 46,
      "comments": 2,
      "createdAt": "2026-11-08T03:57:44.582Z"
@@ -55,7 +55,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1347,
+     "plays": 1349,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -73,7 +73,7 @@
      "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
      "title": "Cinderella",
      "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1069,
+     "plays": 1076,
      "likes": 262,
      "comments": 20,
      "createdAt": "2026-06-21T15:36:59.731Z"
@@ -91,7 +91,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2257,
+     "plays": 2258,
      "likes": 298,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -255,8 +255,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 734,
-     "likes": 9,
+     "views": 736,
+     "likes": 10,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -264,7 +264,7 @@
      "hookId": "3a1587a3-49a4-4b02-bb71-83e90523bec4",
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "songTitle": "Do!Pa! （instrumental）",
-     "views": 808,
+     "views": 810,
      "likes": 10,
      "comments": 3,
      "createdAt": "2026-11-08T14:50:18.071695+00:00"
@@ -273,7 +273,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 971,
+     "views": 972,
      "likes": 24,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -300,14 +300,14 @@
   },
   {
    "name": "coban3137",
-   "followers": 1661,
+   "followers": 1662,
    "following": 869,
    "songs": [
     {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 593,
+     "plays": 613,
      "likes": 53,
      "comments": 8,
      "createdAt": "2026-12-06T16:51:18.575Z"
@@ -326,7 +326,7 @@
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "plays": 614,
-     "likes": 102,
+     "likes": 103,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -344,7 +344,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 176,
-     "likes": 75,
+     "likes": 76,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -352,7 +352,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1279,
+     "plays": 1281,
      "likes": 149,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -478,7 +478,7 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3870,
+     "plays": 3879,
      "likes": 628,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
@@ -759,7 +759,7 @@
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 261,
+     "views": 272,
      "likes": 3,
      "comments": 8,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
@@ -804,7 +804,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 681,
+     "views": 683,
      "likes": 17,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
