@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-10T20:30:48.813Z",
+ "generatedAt": "2026-12-11T10:44:59.733Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 988,
+   "followers": 987,
    "following": 386,
    "songs": [
     {
@@ -55,7 +55,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1349,
+     "plays": 1351,
      "likes": 118,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 736,
+     "views": 738,
      "likes": 10,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -300,23 +300,23 @@
   },
   {
    "name": "coban3137",
-   "followers": 1662,
+   "followers": 1663,
    "following": 869,
    "songs": [
     {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 616,
-     "likes": 54,
-     "comments": 8,
+     "plays": 617,
+     "likes": 60,
+     "comments": 9,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
     {
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "title": "Orbital  Noise",
      "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
-     "plays": 1998,
+     "plays": 1999,
      "likes": 435,
      "comments": 20,
      "createdAt": "2026-01-05T04:20:14.764Z"
@@ -325,7 +325,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 614,
+     "plays": 615,
      "likes": 103,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
@@ -352,7 +352,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1285,
+     "plays": 1291,
      "likes": 149,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -759,16 +759,16 @@
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 275,
+     "views": 276,
      "likes": 3,
-     "comments": 8,
+     "comments": 9,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
     },
     {
      "hookId": "9b2708ff-28aa-41c2-b6a5-9cccbb5b8878",
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "songTitle": "Orbital  Noise",
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 20,
      "createdAt": "2026-12-04T13:19:02.017387+00:00"
@@ -777,7 +777,7 @@
      "hookId": "a5ba94e1-9242-4a4f-b9f3-4ff7dc62d853",
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "songTitle": "航跡",
-     "views": 31,
+     "views": 32,
      "likes": 5,
      "comments": 13,
      "createdAt": "2026-11-23T14:59:04.401502+00:00"
@@ -804,7 +804,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 687,
+     "views": 693,
      "likes": 17,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
