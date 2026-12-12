@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-12T03:53:51.610Z",
+ "generatedAt": "2026-12-12T19:09:17.280Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 987,
+   "followers": 989,
    "following": 386,
    "songs": [
     {
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3065,
+     "plays": 3082,
      "likes": 535,
      "comments": 41,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -19,8 +19,8 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1175,
-     "likes": 46,
+     "plays": 1176,
+     "likes": 47,
      "comments": 2,
      "createdAt": "2026-11-08T03:57:44.582Z"
     },
@@ -37,7 +37,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1385,
+     "plays": 1394,
      "likes": 120,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -55,8 +55,8 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1355,
-     "likes": 118,
+     "plays": 1359,
+     "likes": 119,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
     },
@@ -91,7 +91,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2261,
+     "plays": 2264,
      "likes": 298,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -255,7 +255,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 742,
+     "views": 746,
      "likes": 10,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -264,7 +264,7 @@
      "hookId": "3a1587a3-49a4-4b02-bb71-83e90523bec4",
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "songTitle": "Do!Pa! （instrumental）",
-     "views": 810,
+     "views": 811,
      "likes": 10,
      "comments": 3,
      "createdAt": "2026-11-08T14:50:18.071695+00:00"
@@ -273,7 +273,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 975,
+     "views": 978,
      "likes": 24,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -300,15 +300,15 @@
   },
   {
    "name": "coban3137",
-   "followers": 1662,
-   "following": 868,
+   "followers": 1664,
+   "following": 869,
    "songs": [
     {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 619,
-     "likes": 62,
+     "plays": 622,
+     "likes": 66,
      "comments": 10,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
@@ -334,7 +334,7 @@
      "songId": "3667b43f-501c-4443-bba2-c72785145ec6",
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
-     "plays": 509,
+     "plays": 516,
      "likes": 128,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
@@ -344,7 +344,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 183,
-     "likes": 76,
+     "likes": 78,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -352,7 +352,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1291,
+     "plays": 1299,
      "likes": 149,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -759,7 +759,7 @@
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 278,
+     "views": 281,
      "likes": 3,
      "comments": 10,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
