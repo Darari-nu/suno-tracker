@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:42:29.773Z",
+ "generatedAt": "2026-12-16T23:40:28.258Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -10,8 +10,8 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 311,
-     "likes": 93,
+     "plays": 319,
+     "likes": 96,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -19,7 +19,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3303,
+     "plays": 3307,
      "likes": 544,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -273,7 +273,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 200,
+     "views": 204,
      "likes": 6,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
