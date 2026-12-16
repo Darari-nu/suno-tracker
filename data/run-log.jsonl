@@ -71,3 +71,4 @@
 {"ts":"2026-12-14T15:04:58.888Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[{"type":"NEW_SONG","severity":"info","artist":"darari_nu","message":"🆕 **新曲検知** (darari_nu): \"ロンサムボーイ\" が新しくリリースされました！"}]}
 {"ts":"2026-12-15T12:21:24.098Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
 {"ts":"2026-12-16T06:14:50.155Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
+{"ts":"2026-12-16T17:42:29.774Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
