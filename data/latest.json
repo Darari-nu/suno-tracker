@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T17:28:45.553Z",
+ "generatedAt": "2026-12-17T21:39:53.869Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1007,
+   "followers": 1008,
    "following": 400,
    "songs": [
     {
@@ -29,7 +29,7 @@
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "plays": 3313,
-     "likes": 544,
+     "likes": 545,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
     },
@@ -64,7 +64,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1393,
+     "plays": 1394,
      "likes": 123,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -282,7 +282,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 766,
+     "views": 767,
      "likes": 11,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -352,7 +352,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 625,
+     "plays": 633,
      "likes": 104,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
