@@ -75,3 +75,4 @@
 {"ts":"2026-12-16T23:40:28.260Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[{"type":"STALE_DATA","severity":"info","artist":"coban3137","message":"coban3137 の全データが前回と同一。取得がスタックしている可能性あり"}]}
 {"ts":"2026-12-17T04:01:06.108Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
 {"ts":"2026-12-17T11:22:39.958Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
+{"ts":"2026-12-17T17:28:45.554Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":28},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}

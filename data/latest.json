@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T11:22:39.956Z",
+ "generatedAt": "2026-12-17T17:28:45.553Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1006,
-   "following": 398,
+   "followers": 1007,
+   "following": 400,
    "songs": [
     {
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
@@ -19,8 +19,8 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 319,
-     "likes": 98,
+     "plays": 343,
+     "likes": 99,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -28,7 +28,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3312,
+     "plays": 3313,
      "likes": 544,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -37,7 +37,7 @@
      "songId": "384cd200-d0ac-447e-9ff0-949a1d239b51",
      "title": "Own",
      "url": "https://suno.com/song/384cd200-d0ac-447e-9ff0-949a1d239b51",
-     "plays": 818,
+     "plays": 825,
      "likes": 149,
      "comments": 19,
      "createdAt": "2026-10-23T16:46:04.978Z"
@@ -73,7 +73,7 @@
      "songId": "eb6c1961-54ab-402e-8264-40773a4dc570",
      "title": "不敵",
      "url": "https://suno.com/song/eb6c1961-54ab-402e-8264-40773a4dc570",
-     "plays": 632,
+     "plays": 639,
      "likes": 211,
      "comments": 17,
      "createdAt": "2026-07-22T14:02:16.450Z"
@@ -264,7 +264,7 @@
      "hookId": "8c93a0bc-ad55-4024-aadc-0c1797819fa3",
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "songTitle": "ロンサムボーイ",
-     "views": 21,
+     "views": 22,
      "likes": 6,
      "comments": 15,
      "createdAt": "2026-12-14T11:46:46.460579+00:00"
@@ -273,7 +273,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 209,
+     "views": 210,
      "likes": 6,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -327,7 +327,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1665,
+   "followers": 1664,
    "following": 869,
    "songs": [
     {
@@ -379,7 +379,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1308,
+     "plays": 1316,
      "likes": 150,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -703,7 +703,7 @@
      "songId": "e8e1ae73-ae13-4a2b-b1f2-50579111ee94",
      "title": "battle!!（Instrumental）",
      "url": "https://suno.com/song/e8e1ae73-ae13-4a2b-b1f2-50579111ee94",
-     "plays": 1555,
+     "plays": 1571,
      "likes": 149,
      "comments": 5,
      "createdAt": "2025-08-22T15:41:59.367Z"
