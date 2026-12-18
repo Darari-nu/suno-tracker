@@ -1,16 +1,25 @@
 {
- "generatedAt": "2026-12-18T07:34:39.557Z",
+ "generatedAt": "2026-12-18T14:33:04.970Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1008,
+   "followers": 1009,
    "following": 401,
    "songs": [
+    {
+     "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
+     "title": "What Child Is This",
+     "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
+     "plays": 36,
+     "likes": 9,
+     "comments": 2,
+     "createdAt": "2026-12-18T09:44:08.276Z"
+    },
     {
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1471,
+     "plays": 1473,
      "likes": 128,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -19,7 +28,7 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 351,
+     "plays": 358,
      "likes": 100,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
@@ -28,7 +37,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3316,
+     "plays": 3317,
      "likes": 545,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -261,6 +270,15 @@
    ],
    "hooks": [
     {
+     "hookId": "4a2ea474-3437-4ba0-9417-81cc4dcf3618",
+     "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
+     "songTitle": "What Child Is This",
+     "views": 7,
+     "likes": 0,
+     "comments": 2,
+     "createdAt": "2026-12-18T12:42:18.946967+00:00"
+    },
+    {
      "hookId": "8c93a0bc-ad55-4024-aadc-0c1797819fa3",
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "songTitle": "ロンサムボーイ",
@@ -273,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 213,
+     "views": 214,
      "likes": 6,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -309,8 +327,8 @@
      "hookId": "c54f333f-5da6-4ec8-8b88-d6b10c476516",
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "songTitle": "満月と亀",
-     "views": 797,
-     "likes": 22,
+     "views": 799,
+     "likes": 23,
      "comments": 17,
      "createdAt": "2026-10-11T02:37:31.260075+00:00"
     },
@@ -334,7 +352,7 @@
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 647,
+     "plays": 655,
      "likes": 73,
      "comments": 10,
      "createdAt": "2026-12-06T16:51:18.575Z"
@@ -353,7 +371,7 @@
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "plays": 633,
-     "likes": 104,
+     "likes": 105,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -407,7 +425,7 @@
      "title": "Clock Drift",
      "url": "https://suno.com/song/6cdb38e4-7669-470a-8b8e-bffe9dfbe1b8",
      "plays": 334,
-     "likes": 165,
+     "likes": 166,
      "comments": 6,
      "createdAt": "2026-08-30T12:41:24.408Z"
     },
@@ -416,25 +434,16 @@
      "title": "はじまりの場所（instrumental）",
      "url": "https://suno.com/song/85eff203-2ca2-45bb-9a44-6c5e8ee16123",
      "plays": 484,
-     "likes": 97,
+     "likes": 98,
      "comments": 8,
      "createdAt": "2026-08-13T22:16:35.237Z"
-    },
-    {
-     "songId": "d906ef77-42cd-4915-89e4-c7b054bb7176",
-     "title": "LE MARAIS",
-     "url": "https://suno.com/song/d906ef77-42cd-4915-89e4-c7b054bb7176",
-     "plays": 388,
-     "likes": 99,
-     "comments": 7,
-     "createdAt": "2026-08-02T13:52:46.706Z"
     },
     {
      "songId": "a2dc14b2-c50b-4e1e-b702-ec7493e27980",
      "title": "素数",
      "url": "https://suno.com/song/a2dc14b2-c50b-4e1e-b702-ec7493e27980",
-     "plays": 1070,
-     "likes": 290,
+     "plays": 1081,
+     "likes": 291,
      "comments": 29,
      "createdAt": "2026-07-13T12:35:53.392Z"
     },
@@ -461,7 +470,7 @@
      "title": "side:B",
      "url": "https://suno.com/song/9d1157bf-f4e0-44f4-b01a-e8ae2d5ccca1",
      "plays": 879,
-     "likes": 286,
+     "likes": 287,
      "comments": 18,
      "createdAt": "2026-05-05T12:50:15.350Z"
     },
