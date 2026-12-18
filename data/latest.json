@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-18T14:33:04.970Z",
+ "generatedAt": "2026-12-18T19:23:59.982Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1009,
+   "followers": 1010,
    "following": 401,
    "songs": [
     {
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
      "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
-     "plays": 36,
-     "likes": 9,
-     "comments": 2,
+     "plays": 43,
+     "likes": 16,
+     "comments": 3,
      "createdAt": "2026-12-18T09:44:08.276Z"
     },
     {
@@ -20,7 +20,7 @@
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
      "plays": 1473,
-     "likes": 128,
+     "likes": 130,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
     },
@@ -28,8 +28,8 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 358,
-     "likes": 100,
+     "plays": 375,
+     "likes": 104,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -37,7 +37,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3317,
+     "plays": 3319,
      "likes": 545,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -55,8 +55,8 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1199,
-     "likes": 63,
+     "plays": 1206,
+     "likes": 64,
      "comments": 5,
      "createdAt": "2026-11-08T03:57:44.582Z"
     },
@@ -275,7 +275,7 @@
      "songTitle": "What Child Is This",
      "views": 7,
      "likes": 0,
-     "comments": 2,
+     "comments": 3,
      "createdAt": "2026-12-18T12:42:18.946967+00:00"
     },
     {
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 214,
+     "views": 216,
      "likes": 6,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -397,7 +397,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1317,
+     "plays": 1321,
      "likes": 150,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -840,8 +840,8 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 703,
-     "likes": 17,
+     "views": 707,
+     "likes": 18,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
     },
