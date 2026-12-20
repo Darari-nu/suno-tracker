@@ -71,6 +71,7 @@ function dailySnaps(base, perDay, todayGrowth, extra = {}) {
     assert(r.includes('🆕 新曲：なし'), r);
     assert(r.includes('いつも通り'), r);
     assert(r.includes('946（+2）'), r);
+    assert(r.trim().endsWith('🔗 ダッシュボード：<https://darari-nu.github.io/suno-tracker/dashboard/>'), r);
     assert(r.length <= 2000);
   });
 

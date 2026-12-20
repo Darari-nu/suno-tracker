@@ -7,6 +7,9 @@ const DAY = 24 * HOUR;
 const TOLERANCE = 3 * HOUR;
 const JST_OFFSET = 9 * HOUR;
 const STATE_NAME = 'daily-report-state.json';
+const DASHBOARD_URL = 'https://darari-nu.github.io/suno-tracker/dashboard/';
+// <> で囲むと Discord がリンクのプレビュー枠を出さない
+const LINK_LINE = `🔗 ダッシュボード：<${DASHBOARD_URL}>`;
 const DISPLAY_NAMES = { darari_nu: 'Dara', coban3137: 'coban' };
 const DEFAULT_ARTISTS = ['darari_nu', 'coban3137'];
 
@@ -313,13 +316,14 @@ function buildDailyReport(options = {}) {
     }
     if (withTrend) out.push(trend);
     if (notice) out.push(notice);
+    out.push('', LINK_LINE);
     return out.join('\n').replace(/\n{3,}/g, '\n\n').trim();
   };
 
   let text = compose(true, true);
   if (text.length > 2000) text = compose(false, true);
   if (text.length > 2000) text = compose(false, false);
-  if (text.length > 2000) text = text.slice(0, 2000);
+  if (text.length > 2000) text = text.slice(0, 2000 - LINK_LINE.length - 1) + '\n' + LINK_LINE;
   return text;
 }
 
@@ -369,6 +373,7 @@ async function runDailyReportIfDue(options) {
 }
 
 module.exports = {
+  DASHBOARD_URL,
   buildDailyReport, shouldSendDailyReport, runDailyReportIfDue,
   readState, writeState, jstParts, artistDisplay
 };
