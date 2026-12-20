@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:25:37.550Z",
+ "generatedAt": "2026-12-20T13:58:10.005Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -7,11 +7,20 @@
    "following": 404,
    "songs": [
     {
+     "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
+     "title": "Cinderella",
+     "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
+     "plays": 1098,
+     "likes": 265,
+     "comments": 20,
+     "createdAt": "2026-06-21T15:36:59.731Z"
+    },
+    {
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
      "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "plays": 96,
-     "likes": 36,
+     "likes": 37,
      "comments": 3,
      "createdAt": "2026-12-18T09:44:08.276Z"
     },
@@ -28,8 +37,8 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 417,
-     "likes": 113,
+     "plays": 425,
+     "likes": 114,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -37,19 +46,10 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3328,
+     "plays": 3338,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
-    },
-    {
-     "songId": "384cd200-d0ac-447e-9ff0-949a1d239b51",
-     "title": "Own",
-     "url": "https://suno.com/song/384cd200-d0ac-447e-9ff0-949a1d239b51",
-     "plays": 841,
-     "likes": 155,
-     "comments": 19,
-     "createdAt": "2026-10-23T16:46:04.978Z"
     },
     {
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
@@ -59,6 +59,15 @@
      "likes": 67,
      "comments": 5,
      "createdAt": "2026-11-08T03:57:44.582Z"
+    },
+    {
+     "songId": "384cd200-d0ac-447e-9ff0-949a1d239b51",
+     "title": "Own",
+     "url": "https://suno.com/song/384cd200-d0ac-447e-9ff0-949a1d239b51",
+     "plays": 841,
+     "likes": 155,
+     "comments": 19,
+     "createdAt": "2026-10-23T16:46:04.978Z"
     },
     {
      "songId": "e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
@@ -73,7 +82,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1423,
+     "plays": 1433,
      "likes": 124,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -86,15 +95,6 @@
      "likes": 211,
      "comments": 17,
      "createdAt": "2026-07-22T14:02:16.450Z"
-    },
-    {
-     "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "title": "Cinderella",
-     "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1098,
-     "likes": 264,
-     "comments": 20,
-     "createdAt": "2026-06-21T15:36:59.731Z"
     },
     {
      "songId": "06d28e6a-59fa-46d6-a7a1-9203a87eeb4c",
@@ -137,7 +137,7 @@
      "title": "鬼灯",
      "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
      "plays": 1625,
-     "likes": 383,
+     "likes": 384,
      "comments": 25,
      "createdAt": "2026-04-01T14:03:51.967Z"
     },
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 225,
+     "views": 235,
      "likes": 8,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -300,7 +300,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 773,
+     "views": 775,
      "likes": 11,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1664,
+   "followers": 1665,
    "following": 869,
    "songs": [
     {
@@ -353,7 +353,7 @@
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "plays": 678,
-     "likes": 74,
+     "likes": 77,
      "comments": 10,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
