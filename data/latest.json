@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:22:32.799Z",
+ "generatedAt": "2026-12-22T21:46:05.929Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -19,7 +19,7 @@
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
      "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
-     "plays": 97,
+     "plays": 106,
      "likes": 43,
      "comments": 4,
      "createdAt": "2026-12-18T09:44:08.276Z"
@@ -46,7 +46,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3347,
+     "plays": 3348,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -82,7 +82,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1449,
+     "plays": 1450,
      "likes": 124,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -172,7 +172,7 @@
      "songId": "b611d79e-6a38-4c7b-9999-036078b08ed7",
      "title": "蹄",
      "url": "https://suno.com/song/b611d79e-6a38-4c7b-9999-036078b08ed7",
-     "plays": 1610,
+     "plays": 1627,
      "likes": 386,
      "comments": 22,
      "createdAt": "2026-01-28T14:38:25.243Z"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 244,
+     "views": 245,
      "likes": 8,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -300,8 +300,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 783,
-     "likes": 11,
+     "views": 784,
+     "likes": 12,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1665,
+   "followers": 1664,
    "following": 869,
    "songs": [
     {
@@ -541,7 +541,7 @@
      "songId": "79cf91bc-167e-481f-9a49-b581919560c4",
      "title": "BINARY",
      "url": "https://suno.com/song/79cf91bc-167e-481f-9a49-b581919560c4",
-     "plays": 5883,
+     "plays": 5892,
      "likes": 769,
      "comments": 51,
      "createdAt": "2026-01-23T15:24:27.721Z"
