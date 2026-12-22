@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:27:56.695Z",
+ "generatedAt": "2026-12-22T01:08:01.234Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -37,7 +37,7 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 463,
+     "plays": 472,
      "likes": 116,
      "comments": 15,
      "createdAt": "2026-12-14T05:38:08.338Z"
@@ -46,7 +46,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3341,
+     "plays": 3342,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 238,
+     "views": 239,
      "likes": 8,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1664,
+   "followers": 1665,
    "following": 869,
    "songs": [
     {
