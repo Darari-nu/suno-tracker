@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:10:28.058Z",
+ "generatedAt": "2026-12-23T21:44:53.739Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -37,7 +37,7 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 502,
+     "plays": 510,
      "likes": 119,
      "comments": 16,
      "createdAt": "2026-12-14T05:38:08.338Z"
@@ -514,7 +514,7 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3907,
+     "plays": 3908,
      "likes": 628,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
@@ -822,7 +822,7 @@
      "hookId": "df548aa9-68fe-4abc-92d5-aa221e11ec01",
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "songTitle": "Enter",
-     "views": 373,
+     "views": 374,
      "likes": 14,
      "comments": 39,
      "createdAt": "2026-11-13T13:55:36.142944+00:00"
