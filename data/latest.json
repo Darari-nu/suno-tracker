@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T08:06:40.093Z",
+ "generatedAt": "2026-12-23T16:10:28.058Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1016,
+   "followers": 1017,
    "following": 404,
    "songs": [
     {
@@ -37,8 +37,8 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 494,
-     "likes": 118,
+     "plays": 502,
+     "likes": 119,
      "comments": 16,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1664,
+   "followers": 1663,
    "following": 869,
    "songs": [
     {
@@ -397,7 +397,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1330,
+     "plays": 1331,
      "likes": 150,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -840,7 +840,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 716,
+     "views": 717,
      "likes": 18,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
