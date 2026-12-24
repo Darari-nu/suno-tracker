@@ -1,20 +1,11 @@
 {
- "generatedAt": "2026-12-24T02:06:56.570Z",
+ "generatedAt": "2026-12-24T09:41:24.907Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1017,
+   "followers": 1018,
    "following": 404,
    "songs": [
-    {
-     "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "title": "Cinderella",
-     "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1105,
-     "likes": 265,
-     "comments": 21,
-     "createdAt": "2026-06-21T15:36:59.731Z"
-    },
     {
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
@@ -37,7 +28,7 @@
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
-     "plays": 510,
+     "plays": 529,
      "likes": 119,
      "comments": 16,
      "createdAt": "2026-12-14T05:38:08.338Z"
@@ -46,7 +37,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3352,
+     "plays": 3353,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -95,6 +86,15 @@
      "likes": 211,
      "comments": 17,
      "createdAt": "2026-07-22T14:02:16.450Z"
+    },
+    {
+     "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
+     "title": "Cinderella",
+     "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
+     "plays": 1105,
+     "likes": 265,
+     "comments": 21,
+     "createdAt": "2026-06-21T15:36:59.731Z"
     },
     {
      "songId": "06d28e6a-59fa-46d6-a7a1-9203a87eeb4c",
@@ -282,7 +282,7 @@
      "hookId": "8c93a0bc-ad55-4024-aadc-0c1797819fa3",
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "songTitle": "ロンサムボーイ",
-     "views": 26,
+     "views": 27,
      "likes": 8,
      "comments": 16,
      "createdAt": "2026-12-14T11:46:46.460579+00:00"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 249,
+     "views": 250,
      "likes": 8,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -349,12 +349,21 @@
    "following": 869,
    "songs": [
     {
+     "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
+     "title": "Joy to the World ",
+     "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
+     "plays": 68,
+     "likes": 9,
+     "comments": 1,
+     "createdAt": "2026-12-23T21:39:03.510Z"
+    },
+    {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 697,
-     "likes": 78,
-     "comments": 10,
+     "plays": 699,
+     "likes": 79,
+     "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
     {
@@ -371,7 +380,7 @@
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "plays": 634,
-     "likes": 105,
+     "likes": 106,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
     },
@@ -379,8 +388,8 @@
      "songId": "3667b43f-501c-4443-bba2-c72785145ec6",
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
-     "plays": 527,
-     "likes": 130,
+     "plays": 534,
+     "likes": 131,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
     },
@@ -388,7 +397,7 @@
      "songId": "a17fcf24-d059-4568-bb02-207e889d1792",
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
-     "plays": 207,
+     "plays": 216,
      "likes": 81,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
@@ -514,7 +523,7 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3910,
+     "plays": 3927,
      "likes": 628,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
@@ -792,12 +801,21 @@
    ],
    "hooks": [
     {
+     "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
+     "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
+     "songTitle": "Joy to the World ",
+     "views": 48,
+     "likes": 0,
+     "comments": 1,
+     "createdAt": "2026-12-24T05:49:24.265237+00:00"
+    },
+    {
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 293,
+     "views": 295,
      "likes": 3,
-     "comments": 10,
+     "comments": 11,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
     },
     {
@@ -822,7 +840,7 @@
      "hookId": "df548aa9-68fe-4abc-92d5-aa221e11ec01",
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "songTitle": "Enter",
-     "views": 376,
+     "views": 378,
      "likes": 14,
      "comments": 39,
      "createdAt": "2026-11-13T13:55:36.142944+00:00"
