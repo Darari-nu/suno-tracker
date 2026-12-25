@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:00:51.375Z",
+ "generatedAt": "2026-12-25T09:43:36.761Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -11,8 +11,8 @@
      "title": "What Child Is This",
      "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "plays": 113,
-     "likes": 46,
-     "comments": 4,
+     "likes": 47,
+     "comments": 5,
      "createdAt": "2026-12-18T09:44:08.276Z"
     },
     {
@@ -29,7 +29,7 @@
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
      "plays": 529,
-     "likes": 120,
+     "likes": 122,
      "comments": 16,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
@@ -64,7 +64,7 @@
      "songId": "e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
      "title": "鼓動  (Lyrics: coban)",
      "url": "https://suno.com/song/e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
-     "plays": 868,
+     "plays": 877,
      "likes": 104,
      "comments": 9,
      "createdAt": "2026-09-03T00:41:15.874Z"
@@ -182,7 +182,7 @@
      "title": "錯乱",
      "url": "https://suno.com/song/838a4082-03fb-4386-a5f3-61adef134444",
      "plays": 1948,
-     "likes": 400,
+     "likes": 401,
      "comments": 19,
      "createdAt": "2026-01-25T02:13:38.251Z"
     },
@@ -275,7 +275,7 @@
      "songTitle": "What Child Is This",
      "views": 12,
      "likes": 3,
-     "comments": 4,
+     "comments": 5,
      "createdAt": "2026-12-18T12:42:18.946967+00:00"
     },
     {
@@ -352,8 +352,8 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 361,
-     "likes": 29,
+     "plays": 456,
+     "likes": 31,
      "comments": 3,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -523,7 +523,7 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3936,
+     "plays": 3940,
      "likes": 629,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
@@ -804,7 +804,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 305,
+     "views": 394,
      "likes": 4,
      "comments": 3,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
@@ -840,7 +840,7 @@
      "hookId": "df548aa9-68fe-4abc-92d5-aa221e11ec01",
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "songTitle": "Enter",
-     "views": 378,
+     "views": 382,
      "likes": 14,
      "comments": 39,
      "createdAt": "2026-11-13T13:55:36.142944+00:00"
