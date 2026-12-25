@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:57:41.417Z",
+ "generatedAt": "2026-12-25T21:49:14.814Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -37,7 +37,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3357,
+     "plays": 3359,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -55,7 +55,7 @@
      "songId": "384cd200-d0ac-447e-9ff0-949a1d239b51",
      "title": "Own",
      "url": "https://suno.com/song/384cd200-d0ac-447e-9ff0-949a1d239b51",
-     "plays": 848,
+     "plays": 857,
      "likes": 156,
      "comments": 19,
      "createdAt": "2026-10-23T16:46:04.978Z"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 254,
+     "views": 256,
      "likes": 9,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1668,
+   "followers": 1669,
    "following": 870,
    "songs": [
     {
@@ -361,8 +361,8 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 546,
-     "likes": 34,
+     "plays": 613,
+     "likes": 35,
      "comments": 3,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -804,7 +804,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 467,
+     "views": 534,
      "likes": 4,
      "comments": 3,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
