@@ -82,3 +82,4 @@
 {"ts":"2026-12-24T09:41:28.017Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[{"type":"NEW_SONG","severity":"info","artist":"coban3137","message":"🆕 **新曲検知** (coban3137): \"Joy to the World \" が新しくリリースされました！"}]}
 {"ts":"2026-12-24T16:57:17.461Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
 {"ts":"2026-12-24T21:48:50.033Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
+{"ts":"2026-12-25T02:00:51.378Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[]}
