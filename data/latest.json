@@ -1,35 +1,35 @@
 {
- "generatedAt": "2026-12-26T08:05:26.835Z",
+ "generatedAt": "2026-12-26T15:26:24.130Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1017,
+   "followers": 1016,
    "following": 404,
    "songs": [
+    {
+     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "title": "テンセグリティ",
+     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "plays": 3361,
+     "likes": 546,
+     "comments": 43,
+     "createdAt": "2026-03-12T03:13:40.426Z"
+    },
     {
      "songId": "54bef081-c311-4055-8f73-a19633b60a74",
      "title": "鬼灯",
      "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
      "plays": 1640,
-     "likes": 385,
-     "comments": 25,
+     "likes": 387,
+     "comments": 26,
      "createdAt": "2026-04-01T14:03:51.967Z"
-    },
-    {
-     "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
-     "title": "What Child Is This",
-     "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
-     "plays": 120,
-     "likes": 47,
-     "comments": 5,
-     "createdAt": "2026-12-18T09:44:08.276Z"
     },
     {
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
      "plays": 1486,
-     "likes": 132,
+     "likes": 133,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
     },
@@ -38,25 +38,25 @@
      "title": "ロンサムボーイ",
      "url": "https://suno.com/song/b55054ff-f579-4ab8-9b71-de6486496d80",
      "plays": 544,
-     "likes": 123,
+     "likes": 124,
      "comments": 16,
      "createdAt": "2026-12-14T05:38:08.338Z"
     },
     {
-     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "title": "テンセグリティ",
-     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3360,
-     "likes": 546,
-     "comments": 43,
-     "createdAt": "2026-03-12T03:13:40.426Z"
+     "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
+     "title": "What Child Is This",
+     "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
+     "plays": 129,
+     "likes": 48,
+     "comments": 5,
+     "createdAt": "2026-12-18T09:44:08.276Z"
     },
     {
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "title": "Do!Pa! （instrumental）",
      "url": "https://suno.com/song/4703c2bf-c751-4980-a207-4225e5c9e61b",
-     "plays": 1225,
-     "likes": 68,
+     "plays": 1238,
+     "likes": 69,
      "comments": 5,
      "createdAt": "2026-11-08T03:57:44.582Z"
     },
@@ -65,7 +65,7 @@
      "title": "Own",
      "url": "https://suno.com/song/384cd200-d0ac-447e-9ff0-949a1d239b51",
      "plays": 857,
-     "likes": 156,
+     "likes": 157,
      "comments": 19,
      "createdAt": "2026-10-23T16:46:04.978Z"
     },
@@ -74,7 +74,7 @@
      "title": "鼓動  (Lyrics: coban)",
      "url": "https://suno.com/song/e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
      "plays": 877,
-     "likes": 104,
+     "likes": 105,
      "comments": 9,
      "createdAt": "2026-09-03T00:41:15.874Z"
     },
@@ -83,7 +83,7 @@
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "plays": 1462,
-     "likes": 124,
+     "likes": 125,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
     },
@@ -92,7 +92,7 @@
      "title": "不敵",
      "url": "https://suno.com/song/eb6c1961-54ab-402e-8264-40773a4dc570",
      "plays": 639,
-     "likes": 211,
+     "likes": 212,
      "comments": 17,
      "createdAt": "2026-07-22T14:02:16.450Z"
     },
@@ -118,7 +118,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2300,
+     "plays": 2301,
      "likes": 299,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -137,7 +137,7 @@
      "title": "Beast",
      "url": "https://suno.com/song/bb8dc65c-a5f6-4399-9aaf-9b9640dbf08c",
      "plays": 2451,
-     "likes": 490,
+     "likes": 491,
      "comments": 44,
      "createdAt": "2026-04-12T11:57:44.549Z"
     },
@@ -273,7 +273,7 @@
      "hookId": "4a2ea474-3437-4ba0-9417-81cc4dcf3618",
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "songTitle": "What Child Is This",
-     "views": 12,
+     "views": 13,
      "likes": 3,
      "comments": 5,
      "createdAt": "2026-12-18T12:42:18.946967+00:00"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 257,
+     "views": 258,
      "likes": 9,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -318,8 +318,8 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 988,
-     "likes": 24,
+     "views": 989,
+     "likes": 25,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
     },
@@ -345,15 +345,15 @@
   },
   {
    "name": "coban3137",
-   "followers": 1669,
-   "following": 870,
+   "followers": 1670,
+   "following": 871,
    "songs": [
     {
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3942,
-     "likes": 631,
+     "plays": 3943,
+     "likes": 632,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
     },
@@ -361,8 +361,8 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 691,
-     "likes": 36,
+     "plays": 718,
+     "likes": 38,
      "comments": 3,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -371,7 +371,7 @@
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "plays": 702,
-     "likes": 83,
+     "likes": 84,
      "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
@@ -804,7 +804,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 612,
+     "views": 639,
      "likes": 4,
      "comments": 3,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
@@ -840,7 +840,7 @@
      "hookId": "df548aa9-68fe-4abc-92d5-aa221e11ec01",
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "songTitle": "Enter",
-     "views": 384,
+     "views": 385,
      "likes": 14,
      "comments": 39,
      "createdAt": "2026-11-13T13:55:36.142944+00:00"
