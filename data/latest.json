@@ -1,11 +1,20 @@
 {
- "generatedAt": "2026-12-26T01:57:06.069Z",
+ "generatedAt": "2026-12-26T08:05:26.835Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1018,
+   "followers": 1017,
    "following": 404,
    "songs": [
+    {
+     "songId": "54bef081-c311-4055-8f73-a19633b60a74",
+     "title": "鬼灯",
+     "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
+     "plays": 1640,
+     "likes": 385,
+     "comments": 25,
+     "createdAt": "2026-04-01T14:03:51.967Z"
+    },
     {
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
@@ -37,7 +46,7 @@
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3359,
+     "plays": 3360,
      "likes": 546,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -73,7 +82,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1460,
+     "plays": 1462,
      "likes": 124,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -131,15 +140,6 @@
      "likes": 490,
      "comments": 44,
      "createdAt": "2026-04-12T11:57:44.549Z"
-    },
-    {
-     "songId": "54bef081-c311-4055-8f73-a19633b60a74",
-     "title": "鬼灯",
-     "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
-     "plays": 1633,
-     "likes": 384,
-     "comments": 25,
-     "createdAt": "2026-04-01T14:03:51.967Z"
     },
     {
      "songId": "e389d0aa-1acf-48d3-930c-2bca08b4613c",
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 256,
+     "views": 257,
      "likes": 9,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -300,8 +300,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 794,
-     "likes": 12,
+     "views": 796,
+     "likes": 13,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -310,7 +310,7 @@
      "songId": "4703c2bf-c751-4980-a207-4225e5c9e61b",
      "songTitle": "Do!Pa! （instrumental）",
      "views": 813,
-     "likes": 10,
+     "likes": 11,
      "comments": 6,
      "createdAt": "2026-11-08T14:50:18.071695+00:00"
     },
@@ -352,8 +352,8 @@
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "title": "Enter",
      "url": "https://suno.com/song/09e4047d-3e05-42b2-97b0-febe585b71c5",
-     "plays": 3941,
-     "likes": 630,
+     "plays": 3942,
+     "likes": 631,
      "comments": 38,
      "createdAt": "2026-02-24T13:32:38.328Z"
     },
@@ -361,8 +361,8 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 651,
-     "likes": 35,
+     "plays": 691,
+     "likes": 36,
      "comments": 3,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -370,7 +370,7 @@
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 701,
+     "plays": 702,
      "likes": 83,
      "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
@@ -379,7 +379,7 @@
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "title": "Orbital  Noise",
      "url": "https://suno.com/song/7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
-     "plays": 2001,
+     "plays": 2002,
      "likes": 436,
      "comments": 20,
      "createdAt": "2026-01-05T04:20:14.764Z"
@@ -388,7 +388,7 @@
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "title": "航跡",
      "url": "https://suno.com/song/fc1a70e9-7b16-4b9f-a215-a8aa98826521",
-     "plays": 634,
+     "plays": 635,
      "likes": 106,
      "comments": 13,
      "createdAt": "2026-11-21T23:44:18.882Z"
@@ -406,7 +406,7 @@
      "songId": "3667b43f-501c-4443-bba2-c72785145ec6",
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
-     "plays": 535,
+     "plays": 537,
      "likes": 131,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
@@ -415,7 +415,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1331,
+     "plays": 1333,
      "likes": 150,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -424,7 +424,7 @@
      "songId": "f654ba7a-ddde-4adb-b6aa-b28491ee8095",
      "title": "とかげ",
      "url": "https://suno.com/song/f654ba7a-ddde-4adb-b6aa-b28491ee8095",
-     "plays": 643,
+     "plays": 644,
      "likes": 130,
      "comments": 12,
      "createdAt": "2026-09-18T13:19:00.812Z"
@@ -804,7 +804,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 572,
+     "views": 612,
      "likes": 4,
      "comments": 3,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
@@ -813,7 +813,7 @@
      "hookId": "dd5ab80d-85ae-49bc-ad14-6064a60ae319",
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "songTitle": "路地裏サーカス",
-     "views": 297,
+     "views": 298,
      "likes": 3,
      "comments": 11,
      "createdAt": "2026-12-07T12:32:54.159488+00:00"
@@ -822,7 +822,7 @@
      "hookId": "9b2708ff-28aa-41c2-b6a5-9cccbb5b8878",
      "songId": "7a7cd339-97b2-4e17-bcd2-1c6cbbde22a5",
      "songTitle": "Orbital  Noise",
-     "views": 12,
+     "views": 13,
      "likes": 0,
      "comments": 20,
      "createdAt": "2026-12-04T13:19:02.017387+00:00"
@@ -831,7 +831,7 @@
      "hookId": "a5ba94e1-9242-4a4f-b9f3-4ff7dc62d853",
      "songId": "fc1a70e9-7b16-4b9f-a215-a8aa98826521",
      "songTitle": "航跡",
-     "views": 35,
+     "views": 36,
      "likes": 5,
      "comments": 13,
      "createdAt": "2026-11-23T14:59:04.401502+00:00"
@@ -840,7 +840,7 @@
      "hookId": "df548aa9-68fe-4abc-92d5-aa221e11ec01",
      "songId": "09e4047d-3e05-42b2-97b0-febe585b71c5",
      "songTitle": "Enter",
-     "views": 383,
+     "views": 384,
      "likes": 14,
      "comments": 39,
      "createdAt": "2026-11-13T13:55:36.142944+00:00"
@@ -849,7 +849,7 @@
      "hookId": "63b15aa8-6005-446c-9bd1-4e1667634117",
      "songId": "3667b43f-501c-4443-bba2-c72785145ec6",
      "songTitle": "Argus",
-     "views": 48,
+     "views": 50,
      "likes": 7,
      "comments": 11,
      "createdAt": "2026-11-05T15:17:11.335476+00:00"
@@ -858,7 +858,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 717,
+     "views": 719,
      "likes": 18,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
@@ -867,7 +867,7 @@
      "hookId": "0d8adf82-1e2b-4e94-be28-e9ea4e14e10b",
      "songId": "f654ba7a-ddde-4adb-b6aa-b28491ee8095",
      "songTitle": "とかげ",
-     "views": 61,
+     "views": 62,
      "likes": 11,
      "comments": 13,
      "createdAt": "2026-09-18T14:51:57.889557+00:00"
