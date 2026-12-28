@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T21:44:36.927Z",
+ "generatedAt": "2026-12-28T01:52:01.918Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1015,
+   "followers": 1014,
    "following": 404,
    "songs": [
     {
@@ -28,7 +28,7 @@
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "title": "満月と亀",
      "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1488,
+     "plays": 1489,
      "likes": 133,
      "comments": 16,
      "createdAt": "2026-10-06T15:08:07.622Z"
@@ -46,7 +46,7 @@
      "songId": "5689c122-f156-4a17-8f2c-5e533e54f2c3",
      "title": "What Child Is This",
      "url": "https://suno.com/song/5689c122-f156-4a17-8f2c-5e533e54f2c3",
-     "plays": 136,
+     "plays": 143,
      "likes": 49,
      "comments": 5,
      "createdAt": "2026-12-18T09:44:08.276Z"
@@ -327,8 +327,8 @@
      "hookId": "c54f333f-5da6-4ec8-8b88-d6b10c476516",
      "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
      "songTitle": "満月と亀",
-     "views": 807,
-     "likes": 23,
+     "views": 808,
+     "likes": 24,
      "comments": 17,
      "createdAt": "2026-10-11T02:37:31.260075+00:00"
     },
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1670,
+   "followers": 1669,
    "following": 871,
    "songs": [
     {
@@ -361,7 +361,7 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 752,
+     "plays": 755,
      "likes": 41,
      "comments": 3,
      "createdAt": "2026-12-23T21:39:03.510Z"
@@ -550,7 +550,7 @@
      "songId": "79cf91bc-167e-481f-9a49-b581919560c4",
      "title": "BINARY",
      "url": "https://suno.com/song/79cf91bc-167e-481f-9a49-b581919560c4",
-     "plays": 5900,
+     "plays": 5907,
      "likes": 769,
      "comments": 51,
      "createdAt": "2026-01-23T15:24:27.721Z"
@@ -804,7 +804,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 673,
+     "views": 676,
      "likes": 4,
      "comments": 3,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
