@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:52:01.918Z",
+ "generatedAt": "2026-12-28T09:06:08.631Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -82,7 +82,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1464,
+     "plays": 1465,
      "likes": 125,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -100,7 +100,7 @@
      "songId": "7e0f15d1-7945-4677-9af7-9de28604e10c",
      "title": "Cinderella",
      "url": "https://suno.com/song/7e0f15d1-7945-4677-9af7-9de28604e10c",
-     "plays": 1120,
+     "plays": 1129,
      "likes": 265,
      "comments": 21,
      "createdAt": "2026-06-21T15:36:59.731Z"
@@ -300,8 +300,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 798,
-     "likes": 13,
+     "views": 799,
+     "likes": 14,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -345,7 +345,7 @@
   },
   {
    "name": "coban3137",
-   "followers": 1669,
+   "followers": 1668,
    "following": 871,
    "songs": [
     {
