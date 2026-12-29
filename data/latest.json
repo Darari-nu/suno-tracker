@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-28T20:30:08.842Z",
+ "generatedAt": "2026-12-29T03:22:11.437Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1014,
+   "followers": 1013,
    "following": 404,
    "songs": [
     {
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3364,
+     "plays": 3365,
      "likes": 547,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -118,7 +118,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2301,
+     "plays": 2305,
      "likes": 299,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -163,7 +163,7 @@
      "songId": "a0dd7606-0a87-4312-9fef-34ccef5a52e6",
      "title": "LIFE",
      "url": "https://suno.com/song/a0dd7606-0a87-4312-9fef-34ccef5a52e6",
-     "plays": 889,
+     "plays": 897,
      "likes": 361,
      "comments": 21,
      "createdAt": "2026-02-06T16:41:15.835Z"
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 261,
+     "views": 262,
      "likes": 9,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -318,7 +318,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 989,
+     "views": 993,
      "likes": 25,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
