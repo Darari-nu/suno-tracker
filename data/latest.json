@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-30T16:43:56.124Z",
+ "generatedAt": "2026-12-30T22:36:39.448Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1014,
+   "followers": 1015,
    "following": 404,
    "songs": [
     {
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3370,
+     "plays": 3373,
      "likes": 547,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -82,7 +82,7 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1515,
+     "plays": 1516,
      "likes": 125,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
@@ -291,8 +291,8 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 267,
-     "likes": 10,
+     "views": 270,
+     "likes": 11,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
     },
@@ -300,7 +300,7 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 849,
+     "views": 850,
      "likes": 14,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
@@ -345,16 +345,16 @@
   },
   {
    "name": "coban3137",
-   "followers": 1672,
-   "following": 874,
+   "followers": 1673,
+   "following": 875,
    "songs": [
     {
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
-     "plays": 138,
-     "likes": 74,
-     "comments": 6,
+     "plays": 176,
+     "likes": 85,
+     "comments": 8,
      "createdAt": "2026-12-29T00:31:16.210Z"
     },
     {
@@ -362,7 +362,7 @@
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "plays": 738,
-     "likes": 92,
+     "likes": 94,
      "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
@@ -389,7 +389,7 @@
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
      "plays": 942,
-     "likes": 52,
+     "likes": 55,
      "comments": 5,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -407,7 +407,7 @@
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
      "plays": 538,
-     "likes": 131,
+     "likes": 132,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
     },
@@ -415,7 +415,7 @@
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "title": "Gestalt",
      "url": "https://suno.com/song/431563b8-c770-4039-88a5-539a0e6ef76e",
-     "plays": 1335,
+     "plays": 1336,
      "likes": 151,
      "comments": 12,
      "createdAt": "2026-10-17T07:45:58.345Z"
@@ -813,9 +813,9 @@
      "hookId": "fe97b98e-1ece-4234-afa1-a3e6453cf1be",
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "songTitle": "muddy",
-     "views": 7,
+     "views": 38,
      "likes": 0,
-     "comments": 6,
+     "comments": 8,
      "createdAt": "2026-12-30T14:12:35.463015+00:00"
     },
     {
@@ -876,7 +876,7 @@
      "hookId": "cfb7ef08-9cca-4734-af58-a39955bba05f",
      "songId": "431563b8-c770-4039-88a5-539a0e6ef76e",
      "songTitle": "Gestalt",
-     "views": 721,
+     "views": 722,
      "likes": 18,
      "comments": 13,
      "createdAt": "2026-10-17T12:11:15.452255+00:00"
