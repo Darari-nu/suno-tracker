@@ -1,4 +1,3 @@
-{"ts":"2026-11-29T19:45:45.224Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":49}},"anomalies":[]}
 {"ts":"2026-11-30T01:44:07.634Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":49}},"anomalies":[]}
 {"ts":"2026-11-30T10:51:23.253Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":49}},"anomalies":[]}
 {"ts":"2026-11-30T23:51:08.555Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":27},"coban3137":{"success":true,"method":"api","songCount":49}},"anomalies":[]}
@@ -85,3 +84,4 @@
 {"ts":"2026-12-29T03:22:11.439Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":50}},"anomalies":[{"type":"STALE_DATA","severity":"info","artist":"coban3137","message":"coban3137 の全データが前回と同一。取得がスタックしている可能性あり"}]}
 {"ts":"2026-12-29T11:53:26.936Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":51}},"anomalies":[{"type":"NEW_SONG","severity":"info","artist":"coban3137","message":"🆕 **新曲検知** (coban3137): \"muddy\" が新しくリリースされました！"}]}
 {"ts":"2026-12-29T19:27:44.578Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":51}},"anomalies":[]}
+{"ts":"2026-12-30T01:02:45.594Z","artists":{"darari_nu":{"success":true,"method":"api","songCount":29},"coban3137":{"success":true,"method":"api","songCount":51}},"anomalies":[]}

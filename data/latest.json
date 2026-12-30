@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:27:44.577Z",
+ "generatedAt": "2026-12-30T01:02:45.593Z",
  "artists": [
   {
    "name": "darari_nu",
@@ -136,7 +136,7 @@
      "songId": "bb8dc65c-a5f6-4399-9aaf-9b9640dbf08c",
      "title": "Beast",
      "url": "https://suno.com/song/bb8dc65c-a5f6-4399-9aaf-9b9640dbf08c",
-     "plays": 2451,
+     "plays": 2458,
      "likes": 491,
      "comments": 44,
      "createdAt": "2026-04-12T11:57:44.549Z"
@@ -353,7 +353,7 @@
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "plays": 69,
-     "likes": 32,
+     "likes": 37,
      "comments": 5,
      "createdAt": "2026-12-29T00:31:16.210Z"
     },
@@ -362,7 +362,7 @@
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "plays": 714,
-     "likes": 86,
+     "likes": 87,
      "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
@@ -388,7 +388,7 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 838,
+     "plays": 857,
      "likes": 47,
      "comments": 4,
      "createdAt": "2026-12-23T21:39:03.510Z"
@@ -813,7 +813,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 688,
+     "views": 689,
      "likes": 5,
      "comments": 5,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
