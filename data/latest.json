@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-31T11:47:37.808Z",
+ "generatedAt": "2026-12-31T19:18:13.076Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1016,
+   "followers": 1017,
    "following": 404,
    "songs": [
     {
@@ -352,17 +352,17 @@
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
-     "plays": 247,
-     "likes": 96,
-     "comments": 11,
+     "plays": 322,
+     "likes": 105,
+     "comments": 12,
      "createdAt": "2026-12-29T00:31:16.210Z"
     },
     {
      "songId": "a45b0458-1086-4b0b-b2b8-48ea8e691674",
      "title": "路地裏サーカス",
      "url": "https://suno.com/song/a45b0458-1086-4b0b-b2b8-48ea8e691674",
-     "plays": 738,
-     "likes": 96,
+     "plays": 746,
+     "likes": 97,
      "comments": 11,
      "createdAt": "2026-12-06T16:51:18.575Z"
     },
@@ -388,8 +388,8 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 961,
-     "likes": 60,
+     "plays": 970,
+     "likes": 64,
      "comments": 5,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -407,7 +407,7 @@
      "title": "Argus",
      "url": "https://suno.com/song/3667b43f-501c-4443-bba2-c72785145ec6",
      "plays": 538,
-     "likes": 132,
+     "likes": 133,
      "comments": 11,
      "createdAt": "2026-11-05T02:24:29.705Z"
     },
@@ -559,9 +559,9 @@
      "songId": "79cf91bc-167e-481f-9a49-b581919560c4",
      "title": "BINARY",
      "url": "https://suno.com/song/79cf91bc-167e-481f-9a49-b581919560c4",
-     "plays": 5907,
-     "likes": 769,
-     "comments": 51,
+     "plays": 5914,
+     "likes": 770,
+     "comments": 52,
      "createdAt": "2026-01-23T15:24:27.721Z"
     },
     {
@@ -730,7 +730,7 @@
      "songId": "e8e1ae73-ae13-4a2b-b1f2-50579111ee94",
      "title": "battle!!（Instrumental）",
      "url": "https://suno.com/song/e8e1ae73-ae13-4a2b-b1f2-50579111ee94",
-     "plays": 1594,
+     "plays": 1601,
      "likes": 149,
      "comments": 5,
      "createdAt": "2025-08-22T15:41:59.367Z"
@@ -813,9 +813,9 @@
      "hookId": "fe97b98e-1ece-4234-afa1-a3e6453cf1be",
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "songTitle": "muddy",
-     "views": 78,
+     "views": 153,
      "likes": 0,
-     "comments": 11,
+     "comments": 12,
      "createdAt": "2026-12-30T14:12:35.463015+00:00"
     },
     {
