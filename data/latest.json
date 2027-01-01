@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-31T19:18:13.076Z",
+ "generatedAt": "2027-01-01T01:03:48.807Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1017,
+   "followers": 1018,
    "following": 404,
    "songs": [
     {
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "title": "テンセグリティ",
      "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3388,
+     "plays": 3389,
      "likes": 547,
      "comments": 43,
      "createdAt": "2026-03-12T03:13:40.426Z"
@@ -291,8 +291,8 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 285,
-     "likes": 11,
+     "views": 286,
+     "likes": 12,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
     },
@@ -352,8 +352,8 @@
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
-     "plays": 322,
-     "likes": 105,
+     "plays": 352,
+     "likes": 106,
      "comments": 12,
      "createdAt": "2026-12-29T00:31:16.210Z"
     },
@@ -389,7 +389,7 @@
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
      "plays": 970,
-     "likes": 64,
+     "likes": 65,
      "comments": 5,
      "createdAt": "2026-12-23T21:39:03.510Z"
     },
@@ -813,7 +813,7 @@
      "hookId": "fe97b98e-1ece-4234-afa1-a3e6453cf1be",
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "songTitle": "muddy",
-     "views": 153,
+     "views": 183,
      "likes": 0,
      "comments": 12,
      "createdAt": "2026-12-30T14:12:35.463015+00:00"
