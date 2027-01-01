@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T01:03:48.807Z",
+ "generatedAt": "2027-01-01T09:05:04.759Z",
  "artists": [
   {
    "name": "darari_nu",
-   "followers": 1018,
+   "followers": 1019,
    "following": 404,
    "songs": [
     {
@@ -82,8 +82,8 @@
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "title": "狩蜂",
      "url": "https://suno.com/song/565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
-     "plays": 1517,
-     "likes": 125,
+     "plays": 1521,
+     "likes": 126,
      "comments": 12,
      "createdAt": "2026-08-21T11:50:30.545Z"
     },
@@ -118,7 +118,7 @@
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "title": "遠吠え",
      "url": "https://suno.com/song/91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
-     "plays": 2308,
+     "plays": 2312,
      "likes": 299,
      "comments": 30,
      "createdAt": "2026-05-19T13:24:47.040Z"
@@ -300,8 +300,8 @@
      "hookId": "3bcbc91b-d315-47ec-8d78-9f625bd79484",
      "songId": "565ae5ed-2ae8-494f-8e2c-ece6f62b14de",
      "songTitle": "狩蜂",
-     "views": 851,
-     "likes": 14,
+     "views": 855,
+     "likes": 15,
      "comments": 12,
      "createdAt": "2026-11-21T14:46:39.307463+00:00"
     },
@@ -318,7 +318,7 @@
      "hookId": "f3885d75-698b-4019-8970-338ffd46dc80",
      "songId": "91ccd9fb-a61f-42ac-b7e3-26b02d00788c",
      "songTitle": "遠吠え",
-     "views": 996,
+     "views": 1000,
      "likes": 25,
      "comments": 30,
      "createdAt": "2026-10-31T12:28:45.376612+00:00"
@@ -352,8 +352,8 @@
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
-     "plays": 352,
-     "likes": 106,
+     "plays": 357,
+     "likes": 108,
      "comments": 12,
      "createdAt": "2026-12-29T00:31:16.210Z"
     },
@@ -388,7 +388,7 @@
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "title": "Joy to the World ",
      "url": "https://suno.com/song/3c1680ce-766d-4063-ad46-10ede5318f07",
-     "plays": 970,
+     "plays": 971,
      "likes": 65,
      "comments": 5,
      "createdAt": "2026-12-23T21:39:03.510Z"
@@ -560,7 +560,7 @@
      "title": "BINARY",
      "url": "https://suno.com/song/79cf91bc-167e-481f-9a49-b581919560c4",
      "plays": 5914,
-     "likes": 770,
+     "likes": 771,
      "comments": 52,
      "createdAt": "2026-01-23T15:24:27.721Z"
     },
@@ -813,7 +813,7 @@
      "hookId": "fe97b98e-1ece-4234-afa1-a3e6453cf1be",
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "songTitle": "muddy",
-     "views": 183,
+     "views": 188,
      "likes": 0,
      "comments": 12,
      "createdAt": "2026-12-30T14:12:35.463015+00:00"
@@ -822,7 +822,7 @@
      "hookId": "5c4a3871-1284-480e-b098-57fbf925a08e",
      "songId": "3c1680ce-766d-4063-ad46-10ede5318f07",
      "songTitle": "Joy to the World ",
-     "views": 692,
+     "views": 693,
      "likes": 5,
      "comments": 6,
      "createdAt": "2026-12-24T05:49:24.265237+00:00"
