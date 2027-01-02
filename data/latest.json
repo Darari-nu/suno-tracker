@@ -1,38 +1,11 @@
 {
- "generatedAt": "2027-01-02T11:52:50.284Z",
+ "generatedAt": "2027-01-02T17:44:38.733Z",
  "artists": [
   {
    "name": "darari_nu",
    "followers": 1019,
-   "following": 404,
+   "following": 405,
    "songs": [
-    {
-     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "title": "テンセグリティ",
-     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
-     "plays": 3395,
-     "likes": 547,
-     "comments": 43,
-     "createdAt": "2026-03-12T03:13:40.426Z"
-    },
-    {
-     "songId": "54bef081-c311-4055-8f73-a19633b60a74",
-     "title": "鬼灯",
-     "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
-     "plays": 1663,
-     "likes": 388,
-     "comments": 26,
-     "createdAt": "2026-04-01T14:03:51.967Z"
-    },
-    {
-     "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
-     "title": "満月と亀",
-     "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
-     "plays": 1492,
-     "likes": 134,
-     "comments": 16,
-     "createdAt": "2026-10-06T15:08:07.622Z"
-    },
     {
      "songId": "b55054ff-f579-4ab8-9b71-de6486496d80",
      "title": "ロンサムボーイ",
@@ -68,6 +41,15 @@
      "likes": 157,
      "comments": 19,
      "createdAt": "2026-10-23T16:46:04.978Z"
+    },
+    {
+     "songId": "14646725-4011-465a-9f59-9a98169fd0f3",
+     "title": "満月と亀",
+     "url": "https://suno.com/song/14646725-4011-465a-9f59-9a98169fd0f3",
+     "plays": 1492,
+     "likes": 134,
+     "comments": 16,
+     "createdAt": "2026-10-06T15:08:07.622Z"
     },
     {
      "songId": "e60ce0dd-6d17-4b5b-a513-914b7eea59f1",
@@ -140,6 +122,24 @@
      "likes": 491,
      "comments": 44,
      "createdAt": "2026-04-12T11:57:44.549Z"
+    },
+    {
+     "songId": "54bef081-c311-4055-8f73-a19633b60a74",
+     "title": "鬼灯",
+     "url": "https://suno.com/song/54bef081-c311-4055-8f73-a19633b60a74",
+     "plays": 1663,
+     "likes": 388,
+     "comments": 26,
+     "createdAt": "2026-04-01T14:03:51.967Z"
+    },
+    {
+     "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "title": "テンセグリティ",
+     "url": "https://suno.com/song/2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
+     "plays": 3396,
+     "likes": 547,
+     "comments": 43,
+     "createdAt": "2026-03-12T03:13:40.426Z"
     },
     {
      "songId": "e389d0aa-1acf-48d3-930c-2bca08b4613c",
@@ -291,7 +291,7 @@
      "hookId": "086e2015-cdcc-44cf-8589-f00800848b1d",
      "songId": "2c2b8df8-af37-4b91-b0b6-98bb9dcc0759",
      "songTitle": "テンセグリティ",
-     "views": 292,
+     "views": 293,
      "likes": 13,
      "comments": 43,
      "createdAt": "2026-12-13T09:44:09.779339+00:00"
@@ -352,7 +352,7 @@
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "title": "muddy",
      "url": "https://suno.com/song/8aad37e6-1b43-4bab-8af4-61110bffb6ff",
-     "plays": 393,
+     "plays": 395,
      "likes": 114,
      "comments": 14,
      "createdAt": "2026-12-29T00:31:16.210Z"
@@ -398,7 +398,7 @@
      "title": "ABDUCTION",
      "url": "https://suno.com/song/a17fcf24-d059-4568-bb02-207e889d1792",
      "plays": 249,
-     "likes": 88,
+     "likes": 90,
      "comments": 7,
      "createdAt": "2026-11-26T09:46:29.265Z"
     },
@@ -813,8 +813,8 @@
      "hookId": "fe97b98e-1ece-4234-afa1-a3e6453cf1be",
      "songId": "8aad37e6-1b43-4bab-8af4-61110bffb6ff",
      "songTitle": "muddy",
-     "views": 202,
-     "likes": 0,
+     "views": 204,
+     "likes": 1,
      "comments": 14,
      "createdAt": "2026-12-30T14:12:35.463015+00:00"
     },
