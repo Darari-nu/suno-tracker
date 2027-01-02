@@ -19358,3 +19358,11 @@ timestamp,region,period,artist,songId,title,rank,plays,likes
 2027-01-02T04:15:07.949Z,Japanese,Weekly,-,-,-,0,0,0
 2027-01-02T04:15:07.949Z,Japanese,Monthly,coban3137,79cf91bc-167e-481f-9a49-b581919560c4,BINARY,11,5914,771
 2027-01-02T04:15:07.949Z,Japanese,All Time,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Global,Now,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Global,Weekly,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Global,Monthly,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Global,All Time,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Japanese,Now,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Japanese,Weekly,-,-,-,0,0,0
+2027-01-02T11:52:32.860Z,Japanese,Monthly,coban3137,79cf91bc-167e-481f-9a49-b581919560c4,BINARY,11,5914,771
+2027-01-02T11:52:32.860Z,Japanese,All Time,-,-,-,0,0,0
